@@ -1,0 +1,23 @@
+.inline-list {
+  display: flex;
+  gap: 20px;
+  list-style: none;
+}
+
+.image-row {
+  display: flex;
+  gap: 20px;
+}
+
+.image-row img {
+  width: 25%;
+}
+
+.search-form {
+  display: flex;
+  gap: 10px;
+}
+
+.back-home {
+  margin-top: 20px;
+}
